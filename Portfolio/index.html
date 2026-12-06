@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Home | Portfolio</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
@@ -11,18 +11,21 @@
     <!-------Headersection-->
     <header class="site-header">
         <div class="navbar">
-            <span>My Portfolio</span>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a>about</a></li>
-                <li><a>Projects</a></li>
-            </ul> 
+            <span class="navbar-brand">My Portfolio</span>
+            <ul class="nav-links">
+                <li><a class="navlink navlink-active" href="index.html">Home</a></li>
+                <li><a class="navlink" href="about.html">About</a></li>
+                <li><a class="navlink" href="assignments/week01-git.html">Git and GitHub</a></li>
+                <li><a class="navlink" href="assignments/week01-editor.html">Code editor</a></li>
+                <li><a class="navlink" href="assignments/week02-website.html">This website</a></li>
+                <li><a class="navlink" href="public-speaking.html">Public speaking</a></li>
+            </ul>
         </div>
     </header>
 
     <!------Main site section-->
     <main class="site-main">
-        <section class="hello">
+        <section class="hello" id="main">
             <div class="hello-img">
                 <img src="img/Bertin.png" alt="Bertin's Picture" >
             </div>
@@ -38,21 +41,63 @@
                      research, highlighting how I approach problem-solving with a security-first 
                      mindset.
                 </p>
+                <div class="hello-cta">
+                    <a class="btn btn-primary" href="#projects"> projects</a>
+                    <a class="btn btn-outline" href="about.html">About</a>
+                </div>
+            </div>
+        </section>
+
+        <!------Projects section-->
+        <section class="section" id="projects">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-text">Each page documents one task step by step, so anyone can repeat it.</p>
+            <div class="card-grid">
+                <a class="card" href="assignments/week01-git.html">
+                    <h3 class="card-title">Git and GitHub</h3>
+                    <p>Installing Git, creating an SSH key and pushing my first commit.</p>
+                </a>
+                <a class="card" href="assignments/week01-editor.html">
+                    <h3 class="card-title">Code editor</h3>
+                    <p>Setting up Visual Studio Code with a live preview.</p>
+                </a>
+                <a class="card" href="assignments/week02-website.html">
+                    <h3 class="card-title">Building this website</h3>
+                    <p>How this site is organised, written and published.</p>
+                </a>
+            </div>
+        </section>
+
+        <!------Other pages section-->
+        <section class="section" id="more">
+            <h2 class="section-title">More about me</h2>
+            <div class="card-grid">
+                <a class="card" href="about.html">
+                    <h3 class="card-title">About</h3>
+                    <p>My background, studies, skills and goals.</p>
+                </a>
+                <a class="card" href="public-speaking.html">
+                    <h3 class="card-title">Public speaking</h3>
+                    <p>A log of my Toastmasters sessions and feedback.</p>
+                </a>
             </div>
         </section>
 
     </main>
 
     <!-----Footer-section-->
-    <footer class="site_footer">
-      <div class="navbar">
+    <footer class="site-footer">
+        <div class="footer-nav">
             <span>My Portfolio</span>
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a>about</a></li>
-                <li><a>Projects</a></li>
-            </ul> 
-        </div>  
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="assignments/week01-git.html">Git and GitHub</a></li>
+                <li><a href="assignments/week01-editor.html">Code editor</a></li>
+                <li><a href="assignments/week02-website.html">This website</a></li>
+                <li><a href="public-speaking.html">Public speaking</a></li>
+            </ul>
+        </div>
     </footer>
 </body>
 </html>

@@ -1,0 +1,375 @@
+* ,*::before ,*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+     scroll-padding-top: 90px;
+}
+body{
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color:#1a1c1c;
+    background-color:#ffffff;
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+    color:inherit;
+}
+img{
+    display:block;
+    border-radius:50%;
+    max-width: 50%;
+    max-height:350px;
+    
+}
+
+/* header */
+
+.site-header{
+    background-color:#f9f9f9 ;
+    border-bottom: 1px solid black ;
+    position:sticky;
+    top: 0;
+    z-index:50 ;
+    width: 100%;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width:1280px;
+    margin : 0 auto;
+    padding : 24px 48px;
+}
+
+.navbar-brand{
+    font-size:20px;
+    letter-spacing: -o.01em;
+    font-weight: 700;
+    color:#000000;
+}
+
+.nav-links{
+    display:flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+}
+.navlink{
+    font-size:13px;
+    color:#5d5f5f;
+    font-weight:700px;
+    letter-spacing: 0.05em;
+
+}
+
+.navlink:hover ,.navlink-active {
+    color: #000000;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 4px;
+}
+
+/* buuttons --*/
+.btn {
+    display: inline-block;
+    padding: 16px 32px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-align: center;
+    border-radius: 0.75rem;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn-primary {
+    background-color: #000000;
+    color: #ffffff;
+    border-color: #000000;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #000000;
+    border-color: #000000;
+}
+
+.btn-outline:hover {
+    background-color: #eeeeee;
+}
+
+/* cl*/
+a:focus-visible, .btn:focus-visible {
+    outline: 2px solid #000000;
+    outline-offset: 3px;
+}
+
+
+
+/* main layout */
+.site-main{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 48px;
+}
+
+
+/* home */
+.hello{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+    padding:128px 0px;
+    border-bottom:1px solid #000;
+}
+
+
+/* ===== NEW STYLES (added below the original code) ===== */
+
+/* home text */
+.hello-img img{
+    border: 1px solid #000000;
+}
+.hello-title{
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+.hello-desc{
+    color: #5d5f5f;
+    max-width: 700px;
+    margin-bottom: 32px;
+}
+.hello-cta{
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* sections on the home page */
+.section{
+    padding: 96px 0;
+    border-bottom: 1px solid #000000;
+}
+.section-title{
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+.section-text{
+    color: #5d5f5f;
+    margin-bottom: 32px;
+}
+
+/* cards */
+.card-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+.card{
+    display: block;
+    padding: 24px;
+    background-color: #f9f9f9;
+    border: 1px solid #000000;
+    border-radius: 0.75rem;
+}
+.card:hover{
+    background-color: #eeeeee;
+}
+.card-title{
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+/* inner pages */
+.page-header{
+    padding: 96px 0 48px 0;
+    border-bottom: 1px solid #000000;
+}
+.page-title{
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+.page-lead{
+    color: #5d5f5f;
+    max-width: 700px;
+}
+.doc-section{
+    max-width: 800px;
+    padding: 48px 0;
+    border-bottom: 1px solid #dddddd;
+}
+.doc-section h2{
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+.doc-section h3{
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.doc-section p{
+    margin-bottom: 16px;
+}
+.doc-section ul{
+    padding-left: 24px;
+    margin-bottom: 16px;
+}
+.doc-section li{
+    margin-bottom: 8px;
+}
+.doc-section a{
+    text-decoration: underline;
+}
+
+/* numbered steps */
+.steps{
+    padding-left: 24px;
+}
+.steps li{
+    margin-bottom: 32px;
+}
+
+/* code */
+pre{
+    background-color: #1a1c1c;
+    color: #ffffff;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 0.75rem;
+    overflow-x: auto;
+    font-size: 14px;
+}
+code{
+    font-family: monospace;
+}
+p code, li code{
+    background-color: #eeeeee;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* screenshots */
+.figure{
+    margin: 24px 0;
+}
+.figure img{
+    max-width: 100%;
+    max-height: none;
+    border-radius: 0;
+    border: 1px solid #000000;
+}
+.figure figcaption{
+    font-size: 13px;
+    color: #5d5f5f;
+    margin-top: 8px;
+}
+
+/* hint box: replace these with your own text */
+.note{
+    padding: 12px 16px;
+    background-color: #f9f9f9;
+    border-left: 4px solid #000000;
+    color: #5d5f5f;
+}
+
+/* public speaking entries */
+.entry{
+    max-width: 800px;
+    padding: 24px;
+    margin-top: 32px;
+    border: 1px solid #000000;
+    border-radius: 0.75rem;
+}
+.entry h2{
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+.entry-list{
+    list-style: none;
+}
+.entry-list li{
+    margin-bottom: 8px;
+}
+
+/* footer */
+.site-footer{
+    margin-top: 96px;
+    background-color: #f9f9f9;
+    border-top: 1px solid #000000;
+}
+.footer-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 32px 48px;
+    font-size: 13px;
+}
+.footer-nav ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+}
+.footer-nav a{
+    color: #5d5f5f;
+}
+.footer-nav a:hover{
+    color: #000000;
+    text-decoration: underline;
+}
+
+/* small screens */
+@media (max-width: 800px){
+    .navbar{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px 20px;
+    }
+    .nav-links{
+        flex-wrap: wrap;
+        gap: 12px 16px;
+    }
+    .site-main{
+        padding: 0 20px;
+    }
+    .hello{
+        padding: 64px 0;
+    }
+    .hello-title,
+    .page-title{
+        font-size: 32px;
+    }
+    .page-header{
+        padding: 48px 0 32px 0;
+    }
+    .section{
+        padding: 64px 0;
+    }
+    .footer-nav{
+        padding: 24px 20px;
+    }
+    img{
+        max-width: 80%;
+    }
+}
