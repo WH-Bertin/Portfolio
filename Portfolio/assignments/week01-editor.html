@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code editor | Portfolio</title>
+    <link rel="stylesheet" href="../index.css">
+</head>
+<body>
+
+    <!-------Headersection-->
+    <header class="site-header">
+        <div class="navbar">
+            <span class="navbar-brand">My Portfolio</span>
+            <ul class="nav-links">
+                <li><a class="navlink" href="../index.html">Home</a></li>
+                <li><a class="navlink" href="../about.html">About</a></li>
+                <li><a class="navlink" href="../assignments/week01-git.html">Git and GitHub</a></li>
+                <li><a class="navlink navlink-active" href="../assignments/week01-editor.html">Code editor</a></li>
+                <li><a class="navlink" href="../assignments/week02-website.html">This website</a></li>
+                <li><a class="navlink" href="../public-speaking.html">Public speaking</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <header class="page-header">
+            <h1 class="page-title">Code editor</h1>
+            <p class="page-lead">How I installed and set up my code editor for writing and previewing web pages.</p>
+        </header>
+
+        <section class="doc-section" id="assignment">
+            <h2>1. The assignment</h2>
+            <p>Install a code editor, open my repository in it, use its terminal for Git, install a live preview extension and make a commit from the Source Control panel.</p>
+        </section>
+
+        <section class="doc-section" id="what-i-did">
+            <h2>2. What I did</h2>
+            <ol class="steps">
+                <li>
+                    <h3>Install Visual Studio Code</h3>
+                    <p>I downloaded VS Code from code.visualstudio.com and ran the installer. I chose it because it is free, popular and has a built-in terminal and Git support.</p>
+                </li>
+                <li>
+                    <h3>Open my repository folder</h3>
+                    <p>From the terminal, inside my repository folder:</p>
+                    <pre>code .</pre>
+                </li>
+                <li>
+                    <h3>Use the built-in terminal</h3>
+                    <p>I opened it with <code>Ctrl + `</code> and ran my Git commands there:</p>
+                    <pre>git init
+git add .
+git commit -m "Update about page"
+git brach -M main 
+git remote add origin https://github.com/WH-Bertin/Portfolio.git 
+                    </pre>
+                </li>
+                <li>
+                    <h3>Install a live preview extension</h3>
+                    <p>I opened the Extensions panel, searched for <strong>Live Server</strong> and clicked Install. Then I right-clicked <code>index.html</code> and chose Open with Live Server. The page refreshes each time I save.</p>
+            <figure class="figure">
+                <img src="../img/liveserver.png" alt="VS Code Extensions panel with Live Server installed">
+                <figcaption>Figure 1: Live Server installed.</figcaption>
+            </figure>
+                </li>
+                <li>
+                    <h3>Commit from Terminal</h3>
+                    <p>I opened Terminal, typed git commit, add message </p>
+                    <Pre>
+git commit -m "I added message here "
+                    </Pre>
+                </li>
+                <li>
+                    <h3>My workspace</h3>
+            <figure class="figure">
+                <img src="../img/git-in-terminal.png" alt="VS Code showing my site files, the terminal and the live site in a browser">
+                <figcaption>Figure 2: My workspace with the site open.</figcaption>
+            </figure>
+                </li>
+            </ol>
+        </section>
+
+        <section class="doc-section" id="problems">
+            <h2>3. Problems and how I solved them</h2>
+            <ul>
+                <li>
+                    <p>Familirize with git commands </p>
+                    <p class="note">I used cheat sheet of git commands to be famliar with them</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="doc-section" id="learned">
+            <h2>4. What I learned</h2>
+            <li>
+                    <p>Doing many things in terminal rather that using editor only</p>
+                </li>
+        </section>
+
+        <section class="doc-section" id="references">
+            <h2>5. Files and references</h2>
+            <ul>
+                <li>VS Code: <a href="https://code.visualstudio.com/docs">code.visualstudio.com/docs</a></li>
+                <li>Extensions used: Live Server</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-----Footer-section-->
+    <footer class="site-footer">
+        <div class="footer-nav">
+            <span>My Portfolio</span>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../assignments/week01-git.html">Git and GitHub</a></li>
+                <li><a href="../assignments/week01-editor.html">Code editor</a></li>
+                <li><a href="../assignments/week02-website.html">This website</a></li>
+                <li><a href="../public-speaking.html">Public speaking</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
