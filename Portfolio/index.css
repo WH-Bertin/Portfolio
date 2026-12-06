@@ -138,9 +138,6 @@ a:focus-visible, .btn:focus-visible {
     border-bottom:1px solid #000;
 }
 
-
-/* ===== NEW STYLES (added below the original code) ===== */
-
 /* home text */
 .hello-img img{
     border: 1px solid #000000;
@@ -280,7 +277,7 @@ p code, li code{
     margin-top: 8px;
 }
 
-/* hint box: replace these with your own text */
+
 .note{
     padding: 12px 16px;
     background-color: #f9f9f9;
