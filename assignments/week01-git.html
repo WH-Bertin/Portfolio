@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git and GitHub | Portfolio</title>
+    <link rel="stylesheet" href="../index.css">
+</head>
+<body>
+
+    <!-------Headersection-->
+    <header class="site-header">
+        <div class="navbar">
+            <span class="navbar-brand">My Portfolio</span>
+            <ul class="nav-links">
+                <li><a class="navlink" href="../index.html">Home</a></li>
+                <li><a class="navlink" href="../about.html">About</a></li>
+                <li><a class="navlink navlink-active" href="../assignments/week01-git.html">Git and GitHub</a></li>
+                <li><a class="navlink" href="../assignments/week01-editor.html">Code editor</a></li>
+                <li><a class="navlink" href="../assignments/week01-website.html">This website</a></li>
+                <li><a class="navlink" href="../public-speaking.html">Public speaking</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <header class="page-header">
+            <h1 class="page-title">Git and GitHub</h1>
+            <p class="page-lead">How I set up Git, connected it to GitHub with SSH, and pushed my first commit.</p>
+        </header>
+
+        <section class="doc-section" id="assignment">
+            <h2>1. The assignment</h2>
+            <p>Create a GitHub account, install Git, set up an SSH key, create a public repository named <code>yourusername.github.io</code>, then connect it to local folder, add a file, commit and push.</p>
+        </section>
+
+        <section class="doc-section" id="what-i-did">
+            <h2>2. What I did</h2>
+            <ol class="steps">
+                <li>
+                    <h3>Create a GitHub account</h3>
+                    <p>I already had one</p>
+            
+                </li>
+                <li>
+                    <h3>Install Git and set my name and email</h3>
+                    <p>This checks that Git is installed:</p>
+                    <pre>git --version</pre>
+                    <p>These commands tell Git who I am. Every commit will carry this name and email:</p>
+                    <pre>git config --global user.name "WH-Bertin"
+git config --global user.email "abayisengabertin@gmail.com"</pre>
+                </li>
+                <li>
+                    <h3>Create an SSH key</h3>
+                    <p>This creates a key pair on my computer. I pressed Enter to accept the default file location:</p>
+                    <pre>ssh-keygen -t ed25519 -C "abayisengabertin@gmail.com"</pre>
+                    <p>This shows my public key, which I copied:</p>
+                    <pre>cat ~/.ssh/id_ed25519.pub</pre>
+                    <p>On GitHub I went to Settings, then SSH and GPG keys, then New SSH key, and pasted the public key there.</p>
+            <figure class="figure">
+                <img src="../img/SSH.png" alt="GitHub SSH keys settings page showing my new key">
+                <figcaption>Figure 2: My public key added in GitHub settings.</figcaption>
+            </figure>
+                    <p>This tests the connection:</p>
+                    <pre>ssh -T git@github.com</pre>
+                </li>
+                <li>
+                    <h3>Create the repository</h3>
+                    <p>On GitHub I created a public repository named <code>Portfolio.github.io</code>.</p>
+                </li>
+                <li>
+                    <h3>add a file,add remote repo, commit and push</h3>
+                    <pre>git init
+git add .
+git commit -m "initial commit"
+git branch -M main
+git remote add origin https://github.com/WH-Bertin/Portfolio.git
+git push origin main
+git log --oneline</pre>
+                    <p><code>git remote add origin</code> connects my repo with my local folder. <code>git add</code> picks the files to save. <code>git commit</code> saves a snapshot with a message. <code>git branch -M main</code> changes branch to main.<code>git push</code> sends it to GitHub. <code>git log --oneline</code> lists my commits.</p>
+            <figure class="figure">
+                <img src="../img/gitlogs.png" alt="Terminal showing the output of git log --oneline">
+                <figcaption>Figure 3: My commit history.</figcaption>
+            </figure>
+                </li>
+            </ol>
+        </section>
+
+        <section class="doc-section" id="learned">
+            <h2>3. What I learned</h2>
+            <p ><ul>
+                <li>I learned that using SSH keys is safer than using password every time</li>
+            </ul> </p>
+
+        <section class="doc-section" id="references">
+            <h2>5. Files and references</h2>
+            <ul>
+                <li>Git: <a href="https://git-scm.com/doc">git-scm.com/doc</a></li>
+                <li>GitHub SSH guide: <a href="https://docs.github.com/en/authentication">docs.github.com</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-----Footer-section-->
+    <footer class="site-footer">
+        <div class="footer-nav">
+            <span>My Portfolio</span>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../assignments/week01-git.html">Git and GitHub</a></li>
+                <li><a href="../assignments/week01-editor.html">Code editor</a></li>
+                <li><a href="../assignments/week01-website.html">This website</a></li>
+                <li><a href="../public-speaking.html">Public speaking</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
